@@ -1,0 +1,80 @@
+/* ----------------------------- CLOUDS ----------------------------- */
+@keyframes am-weather-cloud-1 {
+  0% { transform: translate(-5px, 0px); }
+  50% { transform: translate(10px, 0px); }
+  100% { transform: translate(-5px, 0px); }
+}
+
+.am-weather-cloud-1 {
+  animation: am-weather-cloud-1 7s linear infinite;
+}
+
+@keyframes am-weather-cloud-2 {
+  0% { transform: translate(0px, 0px); }
+  50% { transform: translate(2px, 0px); }
+  100% { transform: translate(0px, 0px); }
+}
+
+.am-weather-cloud-2 {
+  animation: am-weather-cloud-2 3s linear infinite;
+}
+
+/* ----------------------------- SUN ----------------------------- */
+@keyframes am-weather-sun {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.am-weather-sun {
+  animation: am-weather-sun 9s linear infinite;
+}
+
+@keyframes am-weather-sun-shiny {
+  0% { stroke-dasharray: 3px 10px; stroke-dashoffset: 0px; }
+  50% { stroke-dasharray: 0.1px 10px; stroke-dashoffset: -1px; }
+  100% { stroke-dasharray: 3px 10px; stroke-dashoffset: 0px; }
+}
+
+.am-weather-sun-shiny line {
+  animation: am-weather-sun-shiny 2s linear infinite;
+}
+
+/* ----------------------------- MOON ----------------------------- */
+@keyframes am-weather-moon {
+  0% { transform: rotate(0deg); }
+  50% { transform: rotate(15deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.am-weather-moon {
+  animation: am-weather-moon 6s linear infinite;
+  transform-origin: 12.5px 15.15px;
+}
+
+/* ----------------------------- SNOW ----------------------------- */
+@keyframes am-weather-snow {
+  0% { transform: translateX(0) translateY(0); }
+  33.33% { transform: translateX(-1.2px) translateY(2px); }
+  66.66% { transform: translateX(1.4px) translateY(4px); opacity: 1; }
+  100% { transform: translateX(-1.6px) translateY(6px); opacity: 0; }
+}
+
+@keyframes am-weather-snow-reverse {
+  0% { transform: translateX(0) translateY(0); }
+  33.33% { transform: translateX(1.2px) translateY(2px); }
+  66.66% { transform: translateX(-1.4px) translateY(4px); opacity: 1; }
+  100% { transform: translateX(1.6px) translateY(6px); opacity: 0; }
+}
+
+.am-weather-snow-1, .am-weather-snow-2 {
+  animation: am-weather-snow 2s linear infinite;
+}
+
+.am-weather-snow-3 {
+  animation: am-weather-snow-reverse 2s linear infinite;
+}
+
+/* ----------------------------- EASING ----------------------------- */
+.am-weather-easing-ease-in-out {
+  animation-timing-function: ease-in-out;
+}
